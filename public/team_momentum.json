@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:16:05+00:00",
+  "generated_at": "2026-12-08T06:02:12+00:00",
   "window": {
     "from": "2024-06-01",
     "to": "2026-07-19"
@@ -1398,7 +1398,7 @@
       "avg_goals_conceded": 2.93,
       "win_rate": 7.1,
       "avg_goal_difference": -2.57,
-      "elo": 1241,
+      "elo": 1242,
       "xG_per_90": 0.36,
       "xGA_per_90": 2.93,
       "momentum_score": 51.4,
@@ -2496,10 +2496,10 @@
       "avg_goals_conceded": 0.85,
       "win_rate": 46.2,
       "avg_goal_difference": 0.54,
-      "elo": 1698,
+      "elo": 1699,
       "xG_per_90": 1.38,
       "xGA_per_90": 0.85,
-      "momentum_score": 45.7,
+      "momentum_score": 45.6,
       "gd_form": -1.0,
       "rank": 138
     },
