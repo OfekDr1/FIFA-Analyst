@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:29:30+00:00",
+  "generated_at": "2026-12-11T03:11:15+00:00",
   "as_of": "2026-07-19",
   "simulations": 10000,
   "locked": {
@@ -94,7 +94,7 @@
       "reach_r32": 0.9718,
       "reach_r16": 0.7006,
       "reach_qf": 0.4604,
-      "reach_sf": 0.1945,
+      "reach_sf": 0.1946,
       "reach_final": 0.0679,
       "win": 0.0237
     },
@@ -122,9 +122,9 @@
       "gd": 3,
       "status": "qualified",
       "reach_r32": 1.0,
-      "reach_r16": 0.7373,
-      "reach_qf": 0.3748,
-      "reach_sf": 0.1479,
+      "reach_r16": 0.7374,
+      "reach_qf": 0.3749,
+      "reach_sf": 0.148,
       "reach_final": 0.0556,
       "win": 0.0188
     },
@@ -362,7 +362,7 @@
       "gd": 4,
       "status": "qualified",
       "reach_r32": 0.9994,
-      "reach_r16": 0.3443,
+      "reach_r16": 0.3444,
       "reach_qf": 0.1143,
       "reach_sf": 0.0278,
       "reach_final": 0.0055,
@@ -716,15 +716,15 @@
     {
       "team": "Panama",
       "group": "L",
-      "elo": 1661,
+      "elo": 1649,
       "played": 1,
       "points": 0,
       "gd": -1,
       "status": "active",
       "reach_r32": 0.2089,
-      "reach_r16": 0.0302,
-      "reach_qf": 0.0075,
-      "reach_sf": 0.0013,
+      "reach_r16": 0.03,
+      "reach_qf": 0.0074,
+      "reach_sf": 0.0011,
       "reach_final": 0.0001,
       "win": 0.0
     }
