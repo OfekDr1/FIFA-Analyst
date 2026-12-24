@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:08:27+00:00",
+  "generated_at": "2026-12-24T22:39:58+00:00",
   "window": {
     "from": "2024-06-01",
     "to": "2026-07-19"
@@ -159,7 +159,7 @@
       "elo": 1500,
       "xG_per_90": 2.12,
       "xGA_per_90": 1.75,
-      "momentum_score": 66.2,
+      "momentum_score": 66.1,
       "gd_form": 11.0,
       "rank": 8
     },
@@ -498,10 +498,10 @@
       "avg_goals_conceded": 1.17,
       "win_rate": 33.3,
       "avg_goal_difference": -0.17,
-      "elo": 1423,
+      "elo": 1422,
       "xG_per_90": 1.0,
       "xGA_per_90": 1.17,
-      "momentum_score": 58.5,
+      "momentum_score": 58.6,
       "gd_form": 3.0,
       "rank": 27
     },
@@ -1092,10 +1092,10 @@
       "avg_goals_conceded": 1.24,
       "win_rate": 47.6,
       "avg_goal_difference": 0.52,
-      "elo": 1502,
+      "elo": 1501,
       "xG_per_90": 1.76,
       "xGA_per_90": 1.24,
-      "momentum_score": 53.2,
+      "momentum_score": 53.3,
       "gd_form": 2.0,
       "rank": 60
     },
@@ -2211,7 +2211,7 @@
       "elo": 1241,
       "xG_per_90": 0.61,
       "xGA_per_90": 1.67,
-      "momentum_score": 47.5,
+      "momentum_score": 47.4,
       "gd_form": -7.0,
       "rank": 122
     },
@@ -2244,7 +2244,7 @@
       "avg_goals_conceded": 1.6,
       "win_rate": 45.0,
       "avg_goal_difference": 0.05,
-      "elo": 1397,
+      "elo": 1396,
       "xG_per_90": 1.65,
       "xGA_per_90": 1.6,
       "momentum_score": 47.4,
@@ -2856,7 +2856,7 @@
       "avg_goals_conceded": 4.88,
       "win_rate": 0.0,
       "avg_goal_difference": -4.62,
-      "elo": 1123,
+      "elo": 1124,
       "xG_per_90": 0.25,
       "xGA_per_90": 4.88,
       "momentum_score": 43.7,
@@ -3525,7 +3525,7 @@
       "elo": 1500,
       "xG_per_90": 0.58,
       "xGA_per_90": 2.58,
-      "momentum_score": 31.6,
+      "momentum_score": 31.5,
       "gd_form": -12.0,
       "rank": 195
     },
