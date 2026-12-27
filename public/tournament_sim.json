@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:33:26+00:00",
+  "generated_at": "2026-12-27T16:52:56+00:00",
   "as_of": "2026-07-19",
   "simulations": 10000,
   "locked": {
@@ -311,7 +311,7 @@
     {
       "team": "United States",
       "group": "D",
-      "elo": 1816,
+      "elo": 1815,
       "played": 2,
       "points": 3,
       "gd": 2,
@@ -656,7 +656,7 @@
     {
       "team": "Iraq",
       "group": "I",
-      "elo": 1539,
+      "elo": 1538,
       "played": 1,
       "points": 0,
       "gd": -3,
